@@ -171,16 +171,16 @@ I build systems where people in different roles use the same data for different 
 
 <!-- RECENT_PROJECTS:START -->
 <p align="center">
+<a href="https://github.com/SamaunRezvi/Carbon_IQ"><img alt="C6-BD (Carbon_IQ): Evidence-based mangrove carbon MRV platform for Bangladesh. Real field surveys give each plot an estimate and a lower bound, with a 3D digital twin, a…" src="assets/projects/carbon_iq.svg" width="420" /></a>
 <a href="https://github.com/SamaunRezvi/crack-ruet-mission-01-api"><img alt="Crack Ruet Mission 01 Api: No description yet." src="assets/projects/crack-ruet-mission-01-api.svg" width="420" /></a>
+</p>
+<p align="center">
 <a href="https://github.com/SamaunRezvi/assignment_nine_c"><img alt="FixMate: A device and appliance repair marketplace built with Next.js. Discover verified technicians, book repairs, track job progress, pay securely and share feedback…" src="assets/projects/assignment_nine_c.svg" width="420" /></a>
-</p>
-<p align="center">
 <a href="https://github.com/SamaunRezvi/assignment_nine_s"><img alt="FixMate API: A secure Express and MongoDB backend for the FixMate repair marketplace. Handles role-based access, service approvals, booking workflows, Stripe payments…" src="assets/projects/assignment_nine_s.svg" width="420" /></a>
-<a href="https://github.com/SamaunRezvi/assignment_eight_s"><img alt="StudioSpace API: A secure Express and MongoDB backend for the StudioSpace marketplace. Handles studios, bookings, reviews and wishlists with HTTPOnly JWT protection…" src="assets/projects/assignment_eight_s.svg" width="420" /></a>
 </p>
 <p align="center">
+<a href="https://github.com/SamaunRezvi/assignment_eight_s"><img alt="StudioSpace API: A secure Express and MongoDB backend for the StudioSpace marketplace. Handles studios, bookings, reviews and wishlists with HTTPOnly JWT protection…" src="assets/projects/assignment_eight_s.svg" width="420" /></a>
 <a href="https://github.com/SamaunRezvi/assignment_eight_c"><img alt="StudioSpace: A creator-first studio rental marketplace built with Next.js. Discover photo studios, film stages, podcast lounges and music suites, book by the hour without…" src="assets/projects/assignment_eight_c.svg" width="420" /></a>
-<a href="https://github.com/SamaunRezvi/assignment_seven"><img alt="BazarDor: A clean, Bangla-first market price tracker built with Next.js. Browse everyday essentials, compare prices across markets, follow daily price changes, and…" src="assets/projects/assignment_seven.svg" width="420" /></a>
 </p>
 <!-- RECENT_PROJECTS:END -->
 
