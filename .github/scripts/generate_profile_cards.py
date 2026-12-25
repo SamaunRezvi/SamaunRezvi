@@ -703,8 +703,13 @@ def split_project_text(repo: dict) -> tuple:
     return pretty, text or "No description yet."
 
 
+# Repos kept out of the recent projects section, however recently they were pushed.
+HIDDEN_PROJECTS = {"Ccompiler_error_explainer"}
+
+
 def fetch_recent_repos(limit: int = 6) -> list:
     """Return the most recently pushed public, non-fork repositories, without the profile repo itself."""
+    skipped = {USERNAME.lower()} | {name.lower() for name in HIDDEN_PROJECTS}
     query = """
     query($login: String!, $limit: Int!) {
       user(login: $login) {
@@ -724,8 +729,8 @@ def fetch_recent_repos(limit: int = 6) -> list:
       }
     }
     """
-    nodes = gql(query, {"login": USERNAME, "limit": limit + 1})["user"]["repositories"]["nodes"]
-    return [repo for repo in nodes if repo["name"].lower() != USERNAME.lower()][:limit]
+    nodes = gql(query, {"login": USERNAME, "limit": limit + len(skipped)})["user"]["repositories"]["nodes"]
+    return [repo for repo in nodes if repo["name"].lower() not in skipped][:limit]
 
 
 PROJECTS_DIR = "assets/projects"
