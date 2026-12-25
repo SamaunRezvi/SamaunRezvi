@@ -23,6 +23,8 @@ USERNAME = os.environ.get("USERNAME", "SamaunRezvi")
 TOKEN = os.environ["GITHUB_TOKEN"]
 # Optional metadata-only token, so the language card can count private repos too.
 LANG_TOKEN = os.environ.get("LANG_TOKEN", "")
+# This repo bundles a full MinGW toolchain, which would drown out hand-written code.
+BUNDLED_TOOLCHAIN_REPOS = {"Ccompiler_error_explainer"}
 UTC_OFFSET = float(os.environ.get("UTC_OFFSET", "6"))
 
 # github_dark theme, taken from github-profile-summary-cards src/const/theme.ts
@@ -63,6 +65,8 @@ def sum_languages(repos: list) -> dict:
     """Add up the bytes per language over a list of repository nodes."""
     totals = {}
     for repo in repos:
+        if repo.get("name") in BUNDLED_TOOLCHAIN_REPOS:
+            continue
         for edge in repo["languages"]["edges"]:
             name = edge["node"]["name"]
             totals[name] = totals.get(name, 0) + edge["size"]
@@ -78,6 +82,7 @@ def fetch_private_languages() -> dict:
       user(login: $login) {
         repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
           nodes {
+            name
             languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
               edges { size node { name } }
             }
@@ -102,6 +107,7 @@ def fetch_data() -> tuple:
       user(login: $login) {
         repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
           nodes {
+            name
             stargazerCount
             languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
               edges { size node { name } }
