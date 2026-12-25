@@ -171,16 +171,16 @@ I build systems where people in different roles use the same data for different 
 
 <!-- RECENT_PROJECTS:START -->
 <p align="center">
+<a href="https://github.com/SamaunRezvi/Ccompiler_error_explainer"><img alt="Ccompiler Error Explainer: AI-powered C compiler error analyzer with clear explanations and suggested fixes." src="assets/projects/ccompiler_error_explainer.svg" width="420" /></a>
 <a href="https://github.com/SamaunRezvi/Carbon_IQ"><img alt="C6-BD (Carbon_IQ): Evidence-based mangrove carbon MRV platform for Bangladesh. Real field surveys give each plot an estimate and a lower bound, with a 3D digital twin, a…" src="assets/projects/carbon_iq.svg" width="420" /></a>
+</p>
+<p align="center">
 <a href="https://github.com/SamaunRezvi/KrishiHaat_C"><img alt="KrishiHaat: A farm-to-home harvest pre-order platform built with Next.js. Verified farmer groups post upcoming harvests, buyers pre-order by the kilogram and pay with…" src="assets/projects/krishihaat_c.svg" width="420" /></a>
-</p>
-<p align="center">
 <a href="https://github.com/SamaunRezvi/KrishiHaat_S"><img alt="KrishiHaat API: A secure Express and MongoDB backend for the KrishiHaat harvest pre-order platform. It covers role-based access with JWT, operator verification, batch and…" src="assets/projects/krishihaat_s.svg" width="420" /></a>
-<a href="https://github.com/SamaunRezvi/DotTell"><img alt="Dottell: DotTell is a portable AI agent skill that transforms raw datasets and natural language prompts into interactive Python dashboards through automated data…" src="assets/projects/dottell.svg" width="420" /></a>
 </p>
 <p align="center">
+<a href="https://github.com/SamaunRezvi/DotTell"><img alt="Dottell: DotTell is a portable AI agent skill that transforms raw datasets and natural language prompts into interactive Python dashboards through automated data…" src="assets/projects/dottell.svg" width="420" /></a>
 <a href="https://github.com/SamaunRezvi/crack-ruet-mission-01-api"><img alt="Crack Ruet Mission 01 Api: No description yet." src="assets/projects/crack-ruet-mission-01-api.svg" width="420" /></a>
-<a href="https://github.com/SamaunRezvi/FixMate_C"><img alt="FixMate: A device and appliance repair marketplace built with Next.js. Discover verified technicians, book repairs, track job progress, pay securely and share feedback…" src="assets/projects/fixmate_c.svg" width="420" /></a>
 </p>
 <!-- RECENT_PROJECTS:END -->
 
