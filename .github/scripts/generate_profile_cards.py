@@ -21,6 +21,8 @@ import card_kit
 
 USERNAME = os.environ.get("USERNAME", "SamaunRezvi")
 TOKEN = os.environ["GITHUB_TOKEN"]
+# Optional metadata-only token, so the language card can count private repos too.
+LANG_TOKEN = os.environ.get("LANG_TOKEN", "")
 UTC_OFFSET = float(os.environ.get("UTC_OFFSET", "6"))
 
 # github_dark theme, taken from github-profile-summary-cards src/const/theme.ts
@@ -42,12 +44,12 @@ ICONS = {
 }
 
 
-def gql(query: str, variables: dict) -> dict:
+def gql(query: str, variables: dict, token: str = "") -> dict:
     """Run a GitHub GraphQL query and return its data payload; raise on HTTP or GraphQL errors."""
     r = requests.post(
         "https://api.github.com/graphql",
         json={"query": query, "variables": variables},
-        headers={"Authorization": f"Bearer {TOKEN}"},
+        headers={"Authorization": f"Bearer {token or TOKEN}"},
         timeout=30,
     )
     r.raise_for_status()
@@ -55,6 +57,42 @@ def gql(query: str, variables: dict) -> dict:
     if "errors" in data:
         raise RuntimeError(data["errors"])
     return data["data"]
+
+
+def sum_languages(repos: list) -> dict:
+    """Add up the bytes per language over a list of repository nodes."""
+    totals = {}
+    for repo in repos:
+        for edge in repo["languages"]["edges"]:
+            name = edge["node"]["name"]
+            totals[name] = totals.get(name, 0) + edge["size"]
+    return totals
+
+
+def fetch_private_languages() -> dict:
+    """Return bytes per language over public and private repos, or {} when LANG_TOKEN is missing or fails."""
+    if not LANG_TOKEN:
+        return {}
+    query = """
+    query($login: String!) {
+      user(login: $login) {
+        repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
+          nodes {
+            languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+              edges { size node { name } }
+            }
+          }
+        }
+      }
+    }
+    """
+    try:
+        data = gql(query, {"login": USERNAME}, LANG_TOKEN)
+        return sum_languages(data["user"]["repositories"]["nodes"])
+    except Exception as error:
+        # The workflow log is public, so print the error type only.
+        print(f"LANG_TOKEN failed, counting public repos only: {type(error).__name__}", file=sys.stderr)
+        return {}
 
 
 def fetch_data() -> tuple:
@@ -81,13 +119,9 @@ def fetch_data() -> tuple:
     """
     data = gql(query, {"login": USERNAME})["user"]
 
-    total_stars = 0
-    lang_bytes = {}
-    for repo in data["repositories"]["nodes"]:
-        total_stars += repo["stargazerCount"]
-        for edge in repo["languages"]["edges"]:
-            name = edge["node"]["name"]
-            lang_bytes[name] = lang_bytes.get(name, 0) + edge["size"]
+    repos = data["repositories"]["nodes"]
+    total_stars = sum(repo["stargazerCount"] for repo in repos)
+    lang_bytes = fetch_private_languages() or sum_languages(repos)
 
     cc = data["contributionsCollection"]
     total_commits = 0
