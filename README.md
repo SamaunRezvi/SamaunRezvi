@@ -2,7 +2,7 @@
 
 <table>
 <tr><td>
-&nbsp;🔴&nbsp;&nbsp;🟡&nbsp;&nbsp;🟢&nbsp;&nbsp;&nbsp;<code>·SAMAUN REZVI·&nbsp;</code>
+&nbsp;🔴&nbsp;&nbsp;🟡&nbsp;&nbsp;🟢&nbsp;&nbsp;&nbsp;<code>·SAMAUN REZVI·&nbsp</code>
 </td></tr>
 </table>
 
