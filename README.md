@@ -171,16 +171,16 @@ I build systems where people in different roles use the same data for different 
 
 <!-- RECENT_PROJECTS:START -->
 <p align="center">
-<a href="https://github.com/SamaunRezvi/bidready"><img alt="Bidready: No description yet." src="assets/projects/bidready.svg" width="420" /></a>
-<a href="https://github.com/SamaunRezvi/Carbon_IQ"><img alt="C6-BD (Carbon_IQ): Evidence-based mangrove carbon MRV platform for Bangladesh. Real field surveys give each plot an estimate and a lower bound, with a 3D digital twin, a…" src="assets/projects/carbon_iq.svg" width="420" /></a>
+<a href="https://github.com/SamaunRezvi/sentiment-analysis-lstm-imdb"><img alt="Sentiment Analysis Lstm Imdb: Comparative sentiment analysis on IMDB movie reviews using a Bag-of-Words MLP baseline, Unidirectional LSTM, and Bidirectional LSTM (TensorFlow/Keras).…" src="assets/projects/sentiment-analysis-lstm-imdb.svg" width="420" /></a>
+<a href="https://github.com/SamaunRezvi/assignment_five"><img alt="Dev Stack Builder: A sleek, modern, and fully responsive &quot;Dev Stack Builder&quot; website to explore technologies and build your own development stack." src="assets/projects/assignment_five.svg" width="420" /></a>
 </p>
 <p align="center">
-<a href="https://github.com/SamaunRezvi/KrishiHaat_S"><img alt="KrishiHaat API: A secure Express and MongoDB backend for the KrishiHaat harvest pre-order platform. It covers role-based access with JWT, operator verification, batch and…" src="assets/projects/krishihaat_s.svg" width="420" /></a>
-<a href="https://github.com/SamaunRezvi/KrishiHaat_C"><img alt="KrishiHaat: A farm-to-home harvest pre-order platform built with Next.js. Verified farmer groups post upcoming harvests, buyers pre-order by the kilogram and pay with…" src="assets/projects/krishihaat_c.svg" width="420" /></a>
+<a href="https://github.com/SamaunRezvi/StudioSpace_S"><img alt="StudioSpace API: A secure Express and MongoDB backend for the StudioSpace marketplace. Handles studios, bookings, reviews and wishlists with HTTPOnly JWT protection…" src="assets/projects/studiospace_s.svg" width="420" /></a>
+<a href="https://github.com/SamaunRezvi/StudioSpace_C"><img alt="StudioSpace: A creator-first studio rental marketplace built with Next.js. Discover photo studios, film stages, podcast lounges and music suites, book by the hour without…" src="assets/projects/studiospace_c.svg" width="420" /></a>
 </p>
 <p align="center">
-<a href="https://github.com/SamaunRezvi/DotTell"><img alt="Dottell: DotTell is a portable AI agent skill that transforms raw datasets and natural language prompts into interactive Python dashboards through automated data…" src="assets/projects/dottell.svg" width="420" /></a>
-<a href="https://github.com/SamaunRezvi/crack-ruet-mission-01-api"><img alt="Crack Ruet Mission 01 Api: No description yet." src="assets/projects/crack-ruet-mission-01-api.svg" width="420" /></a>
+<a href="https://github.com/SamaunRezvi/FixMate_C"><img alt="FixMate: A device and appliance repair marketplace built with Next.js. Discover verified technicians, book repairs, track job progress, pay securely and share feedback…" src="assets/projects/fixmate_c.svg" width="420" /></a>
+<a href="https://github.com/SamaunRezvi/FitLog"><img alt="FitLog: A dark, sleek workout library built with Next.js. Browse a curated set of lifts, lock them into today's training plan, save favorites for later, and watch…" src="assets/projects/fitlog.svg" width="420" /></a>
 </p>
 <!-- RECENT_PROJECTS:END -->
 
